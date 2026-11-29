@@ -39,7 +39,10 @@ export function useCalendar() {
 		const tick = () => (now = Date.now() + offset);
 		tick();
 		const id = setInterval(tick, 1000);
-		return () => clearInterval(id);
+		// Prizes and results are baked into the build: a page left open reloads until the next deployment brings them.
+		const stale = () => days.some((d) => d.box.kind === 'drawing' || (d.box.kind !== 'locked' && !d.open));
+		const reload = import.meta.env.DEV ? 0 : setInterval(() => stale() && location.reload(), 60_000);
+		return () => (clearInterval(id), clearInterval(reload));
 	});
 
 	const today = $derived(now === null ? null : todayOf(editionYear, now));
