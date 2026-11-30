@@ -16,13 +16,18 @@ describe('prepareParticipants', () => {
 			'id,prenom,nom,email\n' +
 				'1,Alan,Turing,alan@example.test\n' +
 				'2,Grace,Hopper,grace@example.test\n' +
-				'3,Ada,Love lace,ada@example.test\n'
+				'3,Ada,Love Lace,ada@example.test\n'
 		);
 	});
 
 	it('normalizes accents to NFC', () => {
 		const out = prepareParticipants(HEADER + '01/11/2026 09:30:00,Léa,D,lea@example.test\n');
 		expect(out).toContain('1,Léa,D,');
+	});
+
+	it('capitalizes each word of the names', () => {
+		const out = prepareParticipants(HEADER + '01/11/2026 09:30:00,jEAN-PIERRE,ÉLODIE DE LA TOUR,j@example.test\n');
+		expect(out).toContain('1,Jean-Pierre,Élodie De La Tour,');
 	});
 
 	it('ignores blank rows', () => {
