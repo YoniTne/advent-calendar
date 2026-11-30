@@ -6,6 +6,8 @@ import { PARTICIPANTS_HEADER } from './participants';
 export const FORM_HEADER = ['Horodateur', 'Prénom', 'Nom', 'E-mail'];
 
 const clean = (value: string) => value.normalize('NFC').trim().replace(/\s+/g, ' ');
+/** "BAMBARA" / "jean-pierre" → "Bambara" / "Jean-Pierre". */
+const capitalize = (name: string) => name.toLowerCase().replace(/(^|[\s-])(\p{L})/gu, (_, sep, letter) => sep + letter.toUpperCase());
 
 /** Google's French timestamp `DD/MM/YYYY HH:MM:SS` as a sortable number. */
 function timestamp(value: string, line: number): number {
@@ -42,5 +44,5 @@ export function prepareParticipants(exportText: string): string {
 
 	// Array.prototype.sort is stable: same-second registrations keep the export order.
 	entries.sort((a, b) => a.time - b.time);
-	return toCsv([PARTICIPANTS_HEADER, ...entries.map((e, i) => [String(i + 1), e.prenom, e.nom, e.email])]);
+	return toCsv([PARTICIPANTS_HEADER, ...entries.map((e, i) => [String(i + 1), capitalize(e.prenom), capitalize(e.nom), e.email])]);
 }
