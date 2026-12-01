@@ -19,6 +19,14 @@ export function readParticipants(bytes: Uint8Array, commitment: Commitment): Par
 	const hash = sha256Hex(bytes);
 	if (hash !== commitment.listSha256)
 		throw new Error(`participant list hash ${hash} does not match the commitment ${commitment.listSha256}`);
+	const previous = commitment.previousList;
+	if (previous) {
+		// The previous list is the header and the first `participantCount` lines, byte for byte.
+		let end = 0;
+		for (let lines = 0; lines <= previous.participantCount && end >= 0; lines++) end = bytes.indexOf(10, end) + 1 || -1;
+		if (end < 0 || sha256Hex(bytes.subarray(0, end)) !== previous.listSha256)
+			throw new Error('participant list does not start with the previous list of the commitment');
+	}
 
 	const [header, ...rows] = parseCsv(new TextDecoder('utf-8', { fatal: true }).decode(bytes));
 	if (header?.join(',') !== PARTICIPANTS_HEADER.join(','))

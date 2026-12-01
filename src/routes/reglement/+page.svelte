@@ -12,6 +12,7 @@
 			title: 'Qui peut participer ?',
 			body: [
 				`Les étudiants et personnels de l'INSSET inscrits via le formulaire du club avant le 30 novembre ${editionYear}. La liste est figée à la clôture. Une seule inscription par personne.`,
+				'Exceptionnellement, le formulaire a été rouvert le 1er décembre. Les nouveaux inscrits participent à partir du tirage du 2 décembre. Le tirage du 1er décembre a eu lieu avec la liste initiale et reste inchangé. Les anciens inscrits gardent leur numéro, les nouveaux sont ajoutés à la suite. La nouvelle empreinte est publiée à côté de l’ancienne.',
 				'Les membres du bureau du club peuvent participer et gagner comme tout le monde : le tirage ne laisse à personne le moyen de choisir les gagnants.'
 			]
 		},
@@ -58,9 +59,19 @@
 		}
 	];
 
+	const previous = commitment.previousList;
 	const proof = [
-		{ label: 'Participants', value: String(commitment.participantCount) },
-		{ label: 'Empreinte SHA-256 de la liste', value: commitment.listSha256, mono: true },
+		...(previous
+			? [
+					{ label: 'Participants (liste initiale, tirage du 1er décembre)', value: String(previous.participantCount) },
+					{ label: 'Empreinte SHA-256 de la liste initiale', value: previous.listSha256, mono: true },
+					{ label: 'Participants (liste après réouverture, à partir du 2 décembre)', value: String(commitment.participantCount) },
+					{ label: 'Empreinte SHA-256 de la nouvelle liste', value: commitment.listSha256, mono: true }
+				]
+			: [
+					{ label: 'Participants', value: String(commitment.participantCount) },
+					{ label: 'Empreinte SHA-256 de la liste', value: commitment.listSha256, mono: true }
+				]),
 		{ label: 'Publiée le', value: commitment.publishedAt },
 		{ label: 'Balise drand', value: `${commitment.drand.network} · ${commitment.drand.chainHash}`, mono: true }
 	];

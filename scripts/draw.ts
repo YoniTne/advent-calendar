@@ -20,7 +20,7 @@ function loadList(commitment: Commitment) {
 	if (!b64) return null;
 	const participants = readParticipants(Buffer.from(b64, 'base64'), commitment);
 	log(`participant list matches the commitment (${participants.length} participants)`);
-	return { participantCount: participants.length, names: displayNames(participants) };
+	return { participantCount: participants.length, previousList: commitment.previousList, names: displayNames(participants) };
 }
 
 /** The date to draw up to, or null when there is nothing to do. */

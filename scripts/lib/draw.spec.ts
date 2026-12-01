@@ -102,6 +102,16 @@ describe('published results', () => {
 		expect(Object.keys(full)).toHaveLength(5);
 	});
 
+	it('keep the previous list count up to its last day, then use the new one', async () => {
+		const before = await runDraws('2025-12-01', {}, context(50));
+		const previousList = { participantCount: 50, listSha256: '', usedUntil: '2025-12-01' };
+		const after = await runDraws('2025-12-03', before, context(60, { previousList }));
+		expect(after['2025-12-02'].candidateCount).toBe(60 - before['2025-12-01'].winners.length);
+		const base = { lots, getBeacon: fakeBeacon, log: () => {} };
+		expect(await verifyResults(after, { ...base, list: { participantCount: 60, previousList, names: fakeNames(60) } })).toEqual([]);
+		await expect(runDraws('2025-12-03', before, context(60))).rejects.toThrow(/2025-12-01.*differs/);
+	});
+
 	it('cause a failure when a winner was modified', async () => {
 		const results = await runDraws('2025-12-03', {}, context(50));
 		const tampered: Results = structuredClone(results);
