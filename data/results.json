@@ -1,1 +1,16 @@
-{}
+{
+	"2026-12-01": {
+		"day": 1,
+		"drandRound": 34434712,
+		"randomness": "fff44a8a154d62a8c782332f8eb0f5e3a237205c9259e986d4e4e440fd3902ad",
+		"seed": "f7d40928e3a69f2df10f422689f85c2b0319bf2e0270effc386fea4628a41aef",
+		"candidateCount": 63,
+		"winners": [
+			{
+				"id": 47,
+				"display": "Simon L."
+			}
+		],
+		"drawnAt": "2026-12-01T06:50:56.671Z"
+	}
+}
