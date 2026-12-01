@@ -78,6 +78,10 @@ export interface DrawInput {
 	drawnAt: string;
 }
 
+/** N for date D: the previous list's count up to its `usedUntil` date (docs/DRAW.md §5). */
+export const countOn = (date: string, participantCount: number, previous?: Commitment['previousList']) =>
+	previous && date <= previous.usedUntil ? previous.participantCount : participantCount;
+
 /** Full draw for one day (§4–§7). */
 export function drawDay({ date, beacon, lots, results, participantCount, names, drawnAt }: DrawInput): DayResult {
 	const day = calendarDay(date);
@@ -107,6 +111,7 @@ const drawFields = ({ drawnAt: _, ...rest }: DayResult) => JSON.stringify(rest);
 export interface RunContext {
 	lots: Lot[];
 	participantCount: number;
+	previousList?: Commitment['previousList'];
 	names: Map<number, string>;
 	getBeacon: (round: number) => Promise<Beacon>;
 	now: () => string;
@@ -128,7 +133,8 @@ export async function runDraws(target: string, published: Results, ctx: RunConte
 	for (const date of calendarDatesUpTo(target)) {
 		const beacon = await ctx.getBeacon(roundForDate(date));
 		const existing = results[date];
-		const fresh = drawDay({ date, beacon, results, drawnAt: existing?.drawnAt ?? ctx.now(), ...ctx });
+		const participantCount = countOn(date, ctx.participantCount, ctx.previousList);
+		const fresh = drawDay({ date, beacon, results, drawnAt: existing?.drawnAt ?? ctx.now(), ...ctx, participantCount });
 		if (existing) {
 			if (drawFields(existing) !== drawFields(fresh))
 				throw new Error(`${date}: published result differs from the recomputed draw — refusing to continue`);
@@ -144,9 +150,9 @@ export async function runDraws(target: string, published: Results, ctx: RunConte
 	return results;
 }
 
-export interface VerifyContext extends Omit<RunContext, 'names' | 'participantCount' | 'now'> {
+export interface VerifyContext extends Omit<RunContext, 'names' | 'participantCount' | 'previousList' | 'now'> {
 	/** Present only when the private list is available: winners are then checked too. */
-	list?: { participantCount: number; names: Map<number, string> };
+	list?: { participantCount: number; previousList?: Commitment['previousList']; names: Map<number, string> };
 }
 
 /** §8 verify mode: returns the list of problems found (empty when everything checks out). */
@@ -162,7 +168,9 @@ export async function verifyResults(published: Results, ctx: VerifyContext): Pro
 			if (beacon.randomness !== result.randomness) throw new Error('randomness differs from drand');
 			if (computeSeed(date, beacon.randomness).toString('hex') !== result.seed) throw new Error('seed mismatch');
 			if (ctx.list) {
-				const fresh = drawDay({ date, beacon, lots: ctx.lots, results: published, drawnAt: result.drawnAt, ...ctx.list });
+				const { previousList, ...list } = ctx.list;
+				const participantCount = countOn(date, list.participantCount, previousList);
+				const fresh = drawDay({ date, beacon, lots: ctx.lots, results: published, drawnAt: result.drawnAt, ...list, participantCount });
 				if (drawFields(fresh) !== drawFields(result)) throw new Error('winners or candidate count mismatch');
 			}
 			ctx.log(`${date}: OK`);

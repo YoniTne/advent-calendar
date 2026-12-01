@@ -25,6 +25,12 @@ export interface Commitment {
 	drawTime: string;
 	timezone: 'Europe/Paris';
 	publishedAt: string;
+	/** List used up to `usedUntil` (inclusive), before the form was reopened on 12/01: the first lines of the current list. */
+	previousList?: {
+		participantCount: number;
+		listSha256: string;
+		usedUntil: string;
+	};
 }
 
 /** A winner as published: numeric id and display name only. */

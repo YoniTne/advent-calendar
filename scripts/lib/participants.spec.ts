@@ -48,6 +48,17 @@ describe('readParticipants', () => {
 		expect(() => readParticipants(bytes, commitmentFor(bytes, 2))).toThrow(/duplicate id/);
 	});
 
+	it('checks that the list extends the previous list', () => {
+		const old = encode(rowsOf(people.slice(0, 1)));
+		const bytes = encode(rowsOf(people));
+		const previousList = { participantCount: 1, listSha256: sha256Hex(old), usedUntil: '2026-12-01' };
+		expect(readParticipants(bytes, { ...commitmentFor(bytes, 2), previousList })).toEqual(people);
+		const other = { ...previousList, listSha256: sha256Hex(encode(rowsOf(people.slice(1)))) };
+		expect(() => readParticipants(bytes, { ...commitmentFor(bytes, 2), previousList: other })).toThrow(/previous list/);
+		const tooLong = { ...previousList, participantCount: 3 };
+		expect(() => readParticipants(bytes, { ...commitmentFor(bytes, 2), previousList: tooLong })).toThrow(/previous list/);
+	});
+
 	it('fails on a wrong header', () => {
 		const bytes = encode([['id', 'first', 'last', 'email'], ['1', 'Ada', 'Lovelace', 'a@example.test']]);
 		expect(() => readParticipants(bytes, commitmentFor(bytes, 1))).toThrow(/header/);
