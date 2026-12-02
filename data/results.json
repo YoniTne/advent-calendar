@@ -12,5 +12,19 @@
 			}
 		],
 		"drawnAt": "2026-12-01T06:50:56.671Z"
+	},
+	"2026-12-02": {
+		"day": 2,
+		"drandRound": 34463512,
+		"randomness": "e36c716d6fe8522619b16883a341374adc423b5cddbc710fb02e7d13e30ba2e7",
+		"seed": "46c8ea3b71ff21ba324c312ce95869f835f5adbd9f30699e6603cd5ea5024fe8",
+		"candidateCount": 70,
+		"winners": [
+			{
+				"id": 53,
+				"display": "Steven M."
+			}
+		],
+		"drawnAt": "2026-12-02T06:50:42.417Z"
 	}
 }
