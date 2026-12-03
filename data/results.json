@@ -26,5 +26,19 @@
 			}
 		],
 		"drawnAt": "2026-12-02T06:50:42.417Z"
+	},
+	"2026-12-03": {
+		"day": 3,
+		"drandRound": 34492312,
+		"randomness": "34f91858e0cae2210369093ef8dabfdcf3c81c6a8007fb9676dc27dbf6e73a43",
+		"seed": "bc7edb794206de4adfb366f41bfc08f968e8823fe192d4190ecb97c7ea73ce57",
+		"candidateCount": 69,
+		"winners": [
+			{
+				"id": 42,
+				"display": "Anthony O."
+			}
+		],
+		"drawnAt": "2026-12-03T06:50:46.619Z"
 	}
 }
