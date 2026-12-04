@@ -40,5 +40,19 @@
 			}
 		],
 		"drawnAt": "2026-12-03T06:50:46.619Z"
+	},
+	"2026-12-04": {
+		"day": 4,
+		"drandRound": 34521112,
+		"randomness": "bb46080af28c3802c38c9c7576a38663a2b7f95edb75f395db80f180cc08c8c0",
+		"seed": "a8bd056a4e7370d60f2bbf393a104970fbf3e04ff9162ae2b4d82733fcf78e5a",
+		"candidateCount": 68,
+		"winners": [
+			{
+				"id": 3,
+				"display": "Lydia D."
+			}
+		],
+		"drawnAt": "2026-12-04T06:50:46.419Z"
 	}
 }
