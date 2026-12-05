@@ -54,5 +54,19 @@
 			}
 		],
 		"drawnAt": "2026-12-04T06:50:46.419Z"
+	},
+	"2026-12-05": {
+		"day": 5,
+		"drandRound": 34549912,
+		"randomness": "a110b2ebf2b8b00b124a12f0d56eeb36a3427654244e783e9e30e67ce35be03e",
+		"seed": "c12b3f65f7e88368203e9c2c0b266b5493f1c2a75872b519977e832773c0f809",
+		"candidateCount": 67,
+		"winners": [
+			{
+				"id": 70,
+				"display": "Abdellatif B."
+			}
+		],
+		"drawnAt": "2026-12-05T06:50:50.183Z"
 	}
 }
