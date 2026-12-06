@@ -68,5 +68,19 @@
 			}
 		],
 		"drawnAt": "2026-12-05T06:50:50.183Z"
+	},
+	"2026-12-06": {
+		"day": 6,
+		"drandRound": 34578712,
+		"randomness": "3b130ac3a943a6842757641eda84fc4c3aa5fafe3d8401a74a5368df875a7b86",
+		"seed": "0ee2888f5adbed26e8c023022d8d6987ac5e62ba0b153e77c39a211a6b0921eb",
+		"candidateCount": 66,
+		"winners": [
+			{
+				"id": 60,
+				"display": "Hamza S."
+			}
+		],
+		"drawnAt": "2026-12-06T06:50:46.370Z"
 	}
 }
