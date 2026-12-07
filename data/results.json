@@ -82,5 +82,19 @@
 			}
 		],
 		"drawnAt": "2026-12-06T06:50:46.370Z"
+	},
+	"2026-12-07": {
+		"day": 7,
+		"drandRound": 34607512,
+		"randomness": "60c0dacf25d47c9748addd8c38809178ff335fddcc28139a3cef7b40ef20fa6e",
+		"seed": "5ee29311004a1d7c328e063cf0574f3d90e6c849e166be9f726af2f638386012",
+		"candidateCount": 65,
+		"winners": [
+			{
+				"id": 34,
+				"display": "Nounassou S."
+			}
+		],
+		"drawnAt": "2026-12-07T06:50:44.560Z"
 	}
 }
