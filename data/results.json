@@ -96,5 +96,19 @@
 			}
 		],
 		"drawnAt": "2026-12-07T06:50:44.560Z"
+	},
+	"2026-12-08": {
+		"day": 8,
+		"drandRound": 34636312,
+		"randomness": "e6fc73f0844ec48eba67cec92675f6f5ff7655c21d5488534653677ab83ccef5",
+		"seed": "cb0dc64380c1fc069e20fb0ceab4e49a9884b074505fb2e5797379fdcb29a266",
+		"candidateCount": 64,
+		"winners": [
+			{
+				"id": 19,
+				"display": "Jasmine M."
+			}
+		],
+		"drawnAt": "2026-12-08T06:50:50.382Z"
 	}
 }
