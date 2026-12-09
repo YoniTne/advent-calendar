@@ -110,5 +110,19 @@
 			}
 		],
 		"drawnAt": "2026-12-08T06:50:50.382Z"
+	},
+	"2026-12-09": {
+		"day": 9,
+		"drandRound": 34665112,
+		"randomness": "b5561e28f3e185b396495e59a607b5f0a3cd826d878d102f0a14b83a9b13d3d2",
+		"seed": "29d59c66b0c8eb15e1ff720d32d1958d3996ca21fbeddeeebe3e37db2eea3313",
+		"candidateCount": 63,
+		"winners": [
+			{
+				"id": 30,
+				"display": "Florient A."
+			}
+		],
+		"drawnAt": "2026-12-09T06:50:47.769Z"
 	}
 }
