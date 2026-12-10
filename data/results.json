@@ -124,5 +124,19 @@
 			}
 		],
 		"drawnAt": "2026-12-09T06:50:47.769Z"
+	},
+	"2026-12-10": {
+		"day": 10,
+		"drandRound": 34693912,
+		"randomness": "5c6aa7d51ece1354743974578ada90ad5200caacf836d53a7bd423d9f493c058",
+		"seed": "11630763c3cf92fbea73e53c516e49661330e106888a69d05570f50b72145dd6",
+		"candidateCount": 62,
+		"winners": [
+			{
+				"id": 21,
+				"display": "Augustin B."
+			}
+		],
+		"drawnAt": "2026-12-10T06:50:52.867Z"
 	}
 }
