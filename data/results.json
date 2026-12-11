@@ -138,5 +138,19 @@
 			}
 		],
 		"drawnAt": "2026-12-10T06:50:52.867Z"
+	},
+	"2026-12-11": {
+		"day": 11,
+		"drandRound": 34722712,
+		"randomness": "32a87382ef4b1f453c5ea7174ac2d8f3422f9eb2483f12ad1eae9ff57703d64f",
+		"seed": "480cdb51caf837d1505fb3dc9b66930dc84413ebf43858ac7ab23a9720ee37ca",
+		"candidateCount": 61,
+		"winners": [
+			{
+				"id": 31,
+				"display": "Mélanie F."
+			}
+		],
+		"drawnAt": "2026-12-11T06:50:56.781Z"
 	}
 }
