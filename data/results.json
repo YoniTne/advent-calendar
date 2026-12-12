@@ -152,5 +152,19 @@
 			}
 		],
 		"drawnAt": "2026-12-11T06:50:56.781Z"
+	},
+	"2026-12-12": {
+		"day": 12,
+		"drandRound": 34751512,
+		"randomness": "14a8ede3daca91161d2a290c2162854126b82d9cc281166ea11e71d89f16e480",
+		"seed": "0f7776643ca186449adc07c9cd6c35abe3121fc308433d6cad87ed4e7fe6a369",
+		"candidateCount": 60,
+		"winners": [
+			{
+				"id": 39,
+				"display": "Enzo H."
+			}
+		],
+		"drawnAt": "2026-12-12T06:50:51.384Z"
 	}
 }
