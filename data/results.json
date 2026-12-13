@@ -166,5 +166,19 @@
 			}
 		],
 		"drawnAt": "2026-12-12T06:50:51.384Z"
+	},
+	"2026-12-13": {
+		"day": 13,
+		"drandRound": 34780312,
+		"randomness": "9d1602d5ed0755744cfaf0ecaffc97609c0feeaebded3033ef84e8123c408727",
+		"seed": "31da040420de98f29e8fe8ba403a67a93b14d68d1bb299a64ce3a3ada28a100f",
+		"candidateCount": 59,
+		"winners": [
+			{
+				"id": 49,
+				"display": "Ludovic D."
+			}
+		],
+		"drawnAt": "2026-12-13T06:50:43.651Z"
 	}
 }
