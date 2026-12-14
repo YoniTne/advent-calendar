@@ -180,5 +180,23 @@
 			}
 		],
 		"drawnAt": "2026-12-13T06:50:43.651Z"
+	},
+	"2026-12-14": {
+		"day": 14,
+		"drandRound": 34809112,
+		"randomness": "07dbec4f453455f1de07a0b11bac8c54ce32713cfb979d56672ff46bc3d77d58",
+		"seed": "53bad1dbb55082b915d8d90ade812a46640f4556037b0af48141354c90fc59f5",
+		"candidateCount": 58,
+		"winners": [
+			{
+				"id": 44,
+				"display": "Claudie D."
+			},
+			{
+				"id": 5,
+				"display": "Antoine D."
+			}
+		],
+		"drawnAt": "2026-12-14T06:50:47.112Z"
 	}
 }
