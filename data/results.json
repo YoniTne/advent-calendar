@@ -212,5 +212,19 @@
 			}
 		],
 		"drawnAt": "2026-12-15T06:50:53.285Z"
+	},
+	"2026-12-16": {
+		"day": 16,
+		"drandRound": 34866712,
+		"randomness": "c283487e9f8eeafc9972c0cd35f02b9721435d2c3708bf34c624d0333d2b3b5b",
+		"seed": "63bcf2d463698ac7ed5d879ec10f0d39b3ca08603f07fc4cfd05ad050b0c58fd",
+		"candidateCount": 55,
+		"winners": [
+			{
+				"id": 62,
+				"display": "Soufian L."
+			}
+		],
+		"drawnAt": "2026-12-16T06:50:48.332Z"
 	}
 }
