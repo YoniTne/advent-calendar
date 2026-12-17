@@ -226,5 +226,19 @@
 			}
 		],
 		"drawnAt": "2026-12-16T06:50:48.332Z"
+	},
+	"2026-12-17": {
+		"day": 17,
+		"drandRound": 34895512,
+		"randomness": "c0af4ce79d8d4c5e59dd10dffe3a5b50e9e7f8789bdec557442b78196f79014e",
+		"seed": "851ab43b447e84ca837b9de3ff80fe4c28cfbe472ec431454466bec3a3a5ff86",
+		"candidateCount": 54,
+		"winners": [
+			{
+				"id": 15,
+				"display": "Quentin La."
+			}
+		],
+		"drawnAt": "2026-12-17T06:50:56.375Z"
 	}
 }
