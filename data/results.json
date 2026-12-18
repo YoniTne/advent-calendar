@@ -240,5 +240,19 @@
 			}
 		],
 		"drawnAt": "2026-12-17T06:50:56.375Z"
+	},
+	"2026-12-18": {
+		"day": 18,
+		"drandRound": 34924312,
+		"randomness": "9a1535e47f9703ada80768fcc552acbd9b4fe09cfe77584a9ab5fb4f4922be2b",
+		"seed": "ccd0a0bf070de8da8b2fb5c44ea699f941192423a2bb0968311db2bcd7344964",
+		"candidateCount": 53,
+		"winners": [
+			{
+				"id": 51,
+				"display": "Alessandra J."
+			}
+		],
+		"drawnAt": "2026-12-18T06:50:56.025Z"
 	}
 }
