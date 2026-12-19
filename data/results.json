@@ -254,5 +254,19 @@
 			}
 		],
 		"drawnAt": "2026-12-18T06:50:56.025Z"
+	},
+	"2026-12-19": {
+		"day": 19,
+		"drandRound": 34953112,
+		"randomness": "1b24106741af304cbdd34d2793f0f01b928c1a7e72a030b898e3e9a59847d0b8",
+		"seed": "3f4e43e8d7cde7c236dfb80428ab2fdc8325805d4bc2d8c619faab97c6056b0c",
+		"candidateCount": 52,
+		"winners": [
+			{
+				"id": 2,
+				"display": "Hiba M."
+			}
+		],
+		"drawnAt": "2026-12-19T06:50:56.300Z"
 	}
 }
