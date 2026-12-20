@@ -268,5 +268,19 @@
 			}
 		],
 		"drawnAt": "2026-12-19T06:50:56.300Z"
+	},
+	"2026-12-20": {
+		"day": 20,
+		"drandRound": 34981912,
+		"randomness": "885ed152ff1e5c8d7a24d5fcd5a491d17ba761dffd996e54db6003ec055041df",
+		"seed": "a78d1613de0147b64726be498524cb91d7930de9c315d95e0bf651abde8fdba8",
+		"candidateCount": 51,
+		"winners": [
+			{
+				"id": 23,
+				"display": "Hugo M."
+			}
+		],
+		"drawnAt": "2026-12-20T06:51:12.759Z"
 	}
 }
