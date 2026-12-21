@@ -282,5 +282,19 @@
 			}
 		],
 		"drawnAt": "2026-12-20T06:51:12.759Z"
+	},
+	"2026-12-21": {
+		"day": 21,
+		"drandRound": 35010712,
+		"randomness": "1b882a69d58a2c5f0c690e4a984f081f058a8b067b1638dc3dd486693d415dc6",
+		"seed": "32af18413832ccd40a46ca83186effed0628336dbd5629a1ab16ed18a06e1304",
+		"candidateCount": 50,
+		"winners": [
+			{
+				"id": 7,
+				"display": "Maxime D."
+			}
+		],
+		"drawnAt": "2026-12-21T06:50:57.211Z"
 	}
 }
