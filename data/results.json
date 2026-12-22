@@ -296,5 +296,19 @@
 			}
 		],
 		"drawnAt": "2026-12-21T06:50:57.211Z"
+	},
+	"2026-12-22": {
+		"day": 22,
+		"drandRound": 35039512,
+		"randomness": "84c30aaf92fa73ebe695c250aea357582a5a731722ecb3030d66385de67065cc",
+		"seed": "50585185d4b197bfa981cd51cadefb830faf61c67ae212be1f2e3929e24d2f57",
+		"candidateCount": 49,
+		"winners": [
+			{
+				"id": 40,
+				"display": "Oliver T."
+			}
+		],
+		"drawnAt": "2026-12-22T06:50:57.369Z"
 	}
 }
