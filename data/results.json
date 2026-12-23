@@ -310,5 +310,19 @@
 			}
 		],
 		"drawnAt": "2026-12-22T06:50:57.369Z"
+	},
+	"2026-12-23": {
+		"day": 23,
+		"drandRound": 35068312,
+		"randomness": "fb453374ce4a5e04a043e221bad628192e9c1aabaf57f3afe05ff81ff910ceb4",
+		"seed": "fa7b9257612cb37e6e60b1fcdcb66b462980bf49b8d9afae8d0fc118e8e8a22d",
+		"candidateCount": 48,
+		"winners": [
+			{
+				"id": 20,
+				"display": "Elisa L."
+			}
+		],
+		"drawnAt": "2026-12-23T06:51:04.787Z"
 	}
 }
