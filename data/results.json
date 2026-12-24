@@ -324,5 +324,19 @@
 			}
 		],
 		"drawnAt": "2026-12-23T06:51:04.787Z"
+	},
+	"2026-12-24": {
+		"day": 24,
+		"drandRound": 35097112,
+		"randomness": "40d2ea03936b9aa61ad35f7b528317f82ab3a53d0941e8962d228425b7b2d9ba",
+		"seed": "7797d08925dbd362df9cf0425f4b4620f10691402959669b0b6e139ff749fe1c",
+		"candidateCount": 47,
+		"winners": [
+			{
+				"id": 68,
+				"display": "Taha A."
+			}
+		],
+		"drawnAt": "2026-12-24T06:51:20.406Z"
 	}
 }
